@@ -2,7 +2,7 @@
 // 1280x720 playfield is scaled to fit the window and centred, the margin filled with the
 // backdrop colour. Neon glow, a starfield, particles and the HUD. Text that holds a number is
 // rebuilt only when the number changes, so a frame allocates nothing.
-import { COMBO, FIELD, FONT, KIND, LIVES, PALETTE } from './config.js';
+import { COMBO, FIELD, FONT, KIND, LIVES, PALETTE, PLAYER } from './config.js';
 
 export const SCREEN_TITLE = 'title';
 export const SCREEN_PLAY = 'play';
