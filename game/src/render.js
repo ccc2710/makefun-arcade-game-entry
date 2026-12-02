@@ -9,7 +9,7 @@ export const SCREEN_PLAY = 'play';
 export const SCREEN_PAUSED = 'paused';
 export const SCREEN_OVER = 'over';
 
-const PANEL = { width: 640, top: 150, line: 34, bottom: 76 };
+const PANEL = { width: 800, top: 150, line: 34, bottom: 76 };
 const LIFE_SIZE = 18;
 const LIFE_GAP = 10;
 
